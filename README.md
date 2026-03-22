@@ -31,3 +31,5 @@ A production-ready real-time chat application with WebSocket support.
 3. Make changes and commit: `git commit -m "Your commit message"`
 4. Push changes: `git push origin your-branch-name`
 5. Create a pull request
+---
+Last updated: v1.1.0
