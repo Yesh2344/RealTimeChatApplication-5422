@@ -8,6 +8,7 @@ class TestServer(unittest.TestCase):
         async def test_connection():
             async with websockets.connect("ws://localhost:8080") as websocket:
                 await websocket.send("Hello, server!")
+# Updated - v1.6.3
                 response = await websocket.recv()
                 self.assertEqual(response, "Hello, server!")
 
